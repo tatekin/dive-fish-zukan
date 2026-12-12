@@ -1,10 +1,87 @@
 [
   {
-    "fish": "umeiromodoki",
+    "fish": "nishikifuuraiuo",
+    "spot": "osezaki",
+    "date": "2026-12-10",
+    "sourceUrl": "https://www.cocomo-ds.net/p4-1.html?id=3319",
+    "sourceName": "COCOMO OSEZAKI"
+  },
+  {
+    "fish": "sasahaze",
+    "spot": "osezaki",
+    "date": "2026-12-10",
+    "sourceUrl": "https://www.cocomo-ds.net/p4-1.html?id=3319",
+    "sourceName": "COCOMO OSEZAKI"
+  },
+  {
+    "fish": "ibaratatsu",
+    "spot": "osezaki",
+    "date": "2026-12-09",
+    "sourceUrl": "https://www.seaking-ds.com/seainfo_detail.php?D=20261209",
+    "sourceName": "ダイビングサービス シーキング"
+  },
+  {
+    "fish": "irokaeruankou",
+    "spot": "osezaki",
+    "date": "2026-12-09",
+    "sourceUrl": "https://www.seaking-ds.com/seainfo_detail.php?D=20261209",
+    "sourceName": "ダイビングサービス シーキング"
+  },
+  {
+    "fish": "kamisoriuo",
+    "spot": "osezaki",
+    "date": "2026-12-09",
+    "sourceUrl": "https://www.seaking-ds.com/seainfo_detail.php?D=20261209",
+    "sourceName": "ダイビングサービス シーキング"
+  },
+  {
+    "fish": "kumadorikaeruankou",
+    "spot": "osezaki",
+    "date": "2026-12-09",
+    "sourceUrl": "https://www.seaking-ds.com/seainfo_detail.php?D=20261209",
+    "sourceName": "ダイビングサービス シーキング"
+  },
+  {
+    "fish": "matoudai",
+    "spot": "osezaki",
+    "date": "2026-12-09",
+    "sourceUrl": "https://www.seaking-ds.com/seainfo_detail.php?D=20261209",
+    "sourceName": "ダイビングサービス シーキング"
+  },
+  {
+    "fish": "mijinbenihaze",
+    "spot": "osezaki",
+    "date": "2026-12-09",
+    "sourceUrl": "https://www.cocomo-ds.net/p4-1.html?id=3318",
+    "sourceName": "COCOMO OSEZAKI"
+  },
+  {
+    "fish": "nejirinbou",
+    "spot": "osezaki",
+    "date": "2026-12-09",
+    "sourceUrl": "https://www.seaking-ds.com/seainfo_detail.php?D=20261209",
+    "sourceName": "ダイビングサービス シーキング"
+  },
+  {
+    "fish": "nishikifuuraiuo",
+    "spot": "osezaki",
+    "date": "2026-12-09",
+    "sourceUrl": "https://www.seaking-ds.com/seainfo_detail.php?D=20261209",
+    "sourceName": "ダイビングサービス シーキング"
+  },
+  {
+    "fish": "oomonkaeruankou",
+    "spot": "osezaki",
+    "date": "2026-12-09",
+    "sourceUrl": "https://www.seaking-ds.com/seainfo_detail.php?D=20261209",
+    "sourceName": "ダイビングサービス シーキング"
+  },
+  {
+    "fish": "hakofugu",
     "spot": "osezaki",
     "date": "2026-11-23",
-    "sourceUrl": "https://blog.terrys.jp/2026/11/49415/",
-    "sourceName": "ダイブテリーズ"
+    "sourceUrl": "https://www.marinhouse-leialoha.com/post/海のアイドル-ハコフグ幼魚に夢中-2026-11-23（月）-大瀬崎",
+    "sourceName": "マリンハウス レイアロハ"
   },
   {
     "fish": "shibireei",
@@ -14,11 +91,11 @@
     "sourceName": "ダイブテリーズ"
   },
   {
-    "fish": "hakofugu",
+    "fish": "umeiromodoki",
     "spot": "osezaki",
     "date": "2026-11-23",
-    "sourceUrl": "https://www.marinhouse-leialoha.com/post/海のアイドル-ハコフグ幼魚に夢中-2026-11-23（月）-大瀬崎",
-    "sourceName": "マリンハウス レイアロハ"
+    "sourceUrl": "https://blog.terrys.jp/2026/11/49415/",
+    "sourceName": "ダイブテリーズ"
   },
   {
     "fish": "oomonkaeruankou",
@@ -56,14 +133,14 @@
     "sourceName": "マリンハウス レイアロハ"
   },
   {
-    "fish": "kumadorikaeruankou",
+    "fish": "benikaeruankou",
     "spot": "osezaki",
     "date": "2026-11-13",
     "sourceUrl": "https://www.marinhouse-leialoha.com/post/黒いクマドリカエルアンコウに会ってきました。2026-11-13（金）",
     "sourceName": "マリンハウス レイアロハ"
   },
   {
-    "fish": "benikaeruankou",
+    "fish": "kumadorikaeruankou",
     "spot": "osezaki",
     "date": "2026-11-13",
     "sourceUrl": "https://www.marinhouse-leialoha.com/post/黒いクマドリカエルアンコウに会ってきました。2026-11-13（金）",
@@ -77,7 +154,7 @@
     "sourceName": "マリンハウス レイアロハ"
   },
   {
-    "fish": "nishikifuuraiuo",
+    "fish": "houbou",
     "spot": "osezaki",
     "date": "2026-11-08",
     "sourceUrl": "https://www.marinhouse-leialoha.com/post/個性豊かな海の仲間たち-2026-11-08-日-大瀬崎",
@@ -91,7 +168,7 @@
     "sourceName": "マリンハウス レイアロハ"
   },
   {
-    "fish": "houbou",
+    "fish": "nishikifuuraiuo",
     "spot": "osezaki",
     "date": "2026-11-08",
     "sourceUrl": "https://www.marinhouse-leialoha.com/post/個性豊かな海の仲間たち-2026-11-08-日-大瀬崎",
@@ -140,7 +217,7 @@
     "sourceName": "マリンハウス レイアロハ"
   },
   {
-    "fish": "oomonkaeruankou",
+    "fish": "benikaeruankou",
     "spot": "osezaki",
     "date": "2026-10-22",
     "sourceUrl": "https://diving-kz-marine.com/6833/",
@@ -154,21 +231,21 @@
     "sourceName": "ケイズマリン"
   },
   {
-    "fish": "benikaeruankou",
+    "fish": "oomonkaeruankou",
     "spot": "osezaki",
     "date": "2026-10-22",
     "sourceUrl": "https://diving-kz-marine.com/6833/",
     "sourceName": "ケイズマリン"
   },
   {
-    "fish": "sakatazame",
+    "fish": "hirame",
     "spot": "osezaki",
     "date": "2026-05-10",
     "sourceUrl": "https://blog.terrys.jp/2026/05/46961/",
     "sourceName": "ダイブテリーズ"
   },
   {
-    "fish": "mongaradooshi",
+    "fish": "hirataei",
     "spot": "osezaki",
     "date": "2026-05-10",
     "sourceUrl": "https://blog.terrys.jp/2026/05/46961/",
@@ -183,21 +260,21 @@
     "sourceName": "ダイブテリーズ"
   },
   {
-    "fish": "hirataei",
+    "fish": "mongaradooshi",
     "spot": "osezaki",
     "date": "2026-05-10",
     "sourceUrl": "https://blog.terrys.jp/2026/05/46961/",
     "sourceName": "ダイブテリーズ"
   },
   {
-    "fish": "hirame",
+    "fish": "sakatazame",
     "spot": "osezaki",
     "date": "2026-05-10",
     "sourceUrl": "https://blog.terrys.jp/2026/05/46961/",
     "sourceName": "ダイブテリーズ"
   },
   {
-    "fish": "tengunootoshigo",
+    "fish": "benikaeruankou",
     "spot": "osezaki",
     "point": "wannai",
     "date": "2026-03-12",
@@ -205,7 +282,7 @@
     "sourceName": "ケイズマリン"
   },
   {
-    "fish": "benikaeruankou",
+    "fish": "tengunootoshigo",
     "spot": "osezaki",
     "point": "wannai",
     "date": "2026-03-12",
